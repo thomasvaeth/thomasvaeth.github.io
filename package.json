@@ -2,7 +2,7 @@
   "name": "thomasvaeth.github.io",
   "version": "4.0.0",
   "type": "module",
-  "description": "Thomas Vaeth is a Design Technologist at Square in Seattle, Washington.",
+  "description": "Thomas Vaeth is a Software Engineer at Netflix in Seattle, Washington.",
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",

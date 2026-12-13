@@ -71,18 +71,16 @@
 <Dialog class="Header__dialog" bind:open>
   <Section>
     <TextBlock variant="1" heading="About" contentSize="large">
+      <p>Over the past 10+ years, I have worked on design systems, component libraries, and frontend architecture.</p>
       <p>
-        Over the past 8+ years I have built component libraries, design systems, and CMS&#8209;driven UI platforms used
-        across high&#8209;traffic web experiences.
+        I currently work at Netflix as a Software Engineer on the Hawkins design system across web and TV. I work with
+        designers and engineers to decide what belongs in the system, how components should behave on each platform, and
+        what teams need to use them.
       </p>
       <p>
-        At Block, I helped architect the design system behind Square’s public web platform, building reusable
-        TypeScript&#8209;based components, tokenized styling systems, and developer tooling that help teams ship faster
-        while maintaining consistent, high&#8209;quality interfaces.
-      </p>
-      <p>
-        Previously I worked on growth and product experiences at Redfin and contributed to the frontend modernization of
-        Getty Images’ web platform.
+        Before Netflix, I helped architect the design system behind Square’s public website at Block. Earlier in my
+        career, I built components and prototyped new ideas with product teams at Redfin. I also helped rebuild the
+        homepage and search results at Getty Images.
       </p>
     </TextBlock>
   </Section>
@@ -94,13 +92,13 @@
 
     <div class="Header__images">
       <Image src="/about/running.jpg" alt="Running" />
-      <Image src="/about/ziti.jpg" alt="Ziti" />
+      <Image src="/about/chili.jpg" alt="Chili" />
     </div>
 
     <TextBlock variant="1" contentSize="large">
       <p>
         Outside of work I enjoy running, making pizza, reading fiction, collecting vintage t&#8209;shirts, and spending
-        time with my Brussels Griffon, Ziti.
+        time with my Long-haired Chihuahua, Chili.
       </p>
       <p>I also keep track of the movies I watch on Letterboxd.</p>
     </TextBlock>
@@ -208,9 +206,9 @@
           @extend %full-width-border-reset;
         }
 
-        .Image {
-          filter: grayscale(1);
-        }
+        // .Image {
+        //   filter: grayscale(1);
+        // }
       }
     }
   }

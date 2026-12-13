@@ -1,14 +1,14 @@
 <script lang="ts">
   import Footer from '$lib/components/Footer.svelte';
   import Header from '$lib/components/Header.svelte';
-  import Image from '$lib/components/Image.svelte';
+  // import Image from '$lib/components/Image.svelte';
   import Intro from '$lib/components/Intro.svelte';
-  import Layout from '$lib/components/Layout/Layout.svelte';
-  import ModelViewer from '$lib/components/ModelViewer.svelte';
+  // import Layout from '$lib/components/Layout/Layout.svelte';
+  // import ModelViewer from '$lib/components/ModelViewer.svelte';
   import Progess from '$lib/components/Progess.svelte';
-  import Section from '$lib/components/Section.svelte';
-  import TextBlock from '$lib/components/TextBlock.svelte';
-  import Video from '$lib/components/Video.svelte';
+  // import Section from '$lib/components/Section.svelte';
+  // import TextBlock from '$lib/components/TextBlock.svelte';
+  // import Video from '$lib/components/Video.svelte';
   import type { LetterboxdFeedItem } from '$lib/types/letterboxd-feed';
   import type { SpotifyTrack } from '$lib/types/spotify-track';
 
@@ -22,11 +22,11 @@
   } = $props();
 
   const seoDescription =
-    'Thomas Vaeth is a Design Engineer building scalable design systems and high-traffic web platforms with modern frontend architecture and strong UX.';
+    'Thomas Vaeth is a Software Engineer at Netflix focused on design systems and frontend architecture across web and TV.';
 </script>
 
 <svelte:head>
-  <title>Thomas Vaeth → Design Engineer</title>
+  <title>Thomas Vaeth → Software Engineer</title>
   <link rel="canonical" href="https://thomasvaeth.com/" />
   <meta name="theme-color" content="#ffffff" />
 
@@ -34,7 +34,7 @@
   <meta name="description" content={seoDescription} />
 
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Thomas Vaeth → Design Engineer" />
+  <meta property="og:title" content="Thomas Vaeth → Software Engineer" />
   <meta property="og:url" content="https://thomasvaeth.com/" />
   <meta property="og:site_name" content="Thomas Vaeth" />
   <meta property="og:description" content={seoDescription} />
@@ -42,7 +42,7 @@
 
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:description" content={seoDescription} />
-  <meta name="twitter:title" content="Thomas Vaeth → Design Engineer" />
+  <meta name="twitter:title" content="Thomas Vaeth → Software Engineer" />
   <meta name="twitter:url" content="https://thomasvaeth.com/" />
   <meta name="twitter:image" content="https://thomasvaeth.com/seo.jpg" />
 </svelte:head>
@@ -54,7 +54,7 @@
 <main>
   <Intro />
 
-  <Section>
+  <!-- <Section>
     <TextBlock variant="1•1" company="Block" heading="Growth Surfaces" contentSize="large">
       <p>
         A redesign of Square’s website launched in parallel with Square Register, focused on clarifying the product’s
@@ -78,9 +78,9 @@
     <Layout variant="2•1" columnStart="2">
       <Image src="/block/project-20x/footer.jpg" alt="Footer with closing call to action and form" />
     </Layout>
-  </Section>
+  </Section> -->
 
-  <Section>
+  <!-- <Section>
     <TextBlock variant="1•1" company="Block" heading="Square Handheld & Terminal" contentSize="large">
       <p>
         An international launch campaign for Square Handheld alongside a redesigned Square Terminal experience, focused
@@ -105,9 +105,9 @@
     <Layout variant="1">
       <Image src="/block/handheld/terminal-compare.jpg" alt="Portable hardware comparison" />
     </Layout>
-  </Section>
+  </Section> -->
 
-  <Section>
+  <!-- <Section>
     <TextBlock variant="1•1" company="Block" heading="Public Web Next" contentSize="large">
       <p>
         A full redesign of Square’s website, modernizing the front&#8209;end system, improving performance and
@@ -133,9 +133,9 @@
     <Layout variant="1•2" columnStart="2">
       <Image src="/block/pw-next/content-explorer-2.jpg" alt="Content explorer" />
     </Layout>
-  </Section>
+  </Section> -->
 
-  <Section>
+  <!-- <Section>
     <TextBlock variant="1•1" company="Block" heading="AR Experiences" contentSize="large">
       <p>
         Launched AR hardware experiences so sellers could place Square devices in their own space and evaluate
@@ -149,9 +149,9 @@
         <ModelViewer title="Stand" />
       </Layout>
     </Layout>
-  </Section>
+  </Section> -->
 
-  <Section>
+  <!-- <Section>
     <TextBlock variant="1•1" company="Block" heading="Upgrade" contentSize="large">
       <p>
         An international hardware campaign featuring Square Register, Square Stand, and Square Terminal, designed to
@@ -165,7 +165,7 @@
     <Layout columnStart="3">
       <Video src="/block/upgrade/register.mp4" />
     </Layout>
-  </Section>
+  </Section> -->
 </main>
 
 <Footer spotifyTrack={data.spotifyTrack} />

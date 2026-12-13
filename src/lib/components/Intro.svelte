@@ -12,10 +12,7 @@
   </h1>
 
   <TextBlock variant="1•1" columnStart="2" contentSize="extra-large">
-    <p>
-      I am a Design Engineer who builds high&#8209;traffic, customer&#8209;facing products with a focus on performance
-      and long-term maintainability.
-    </p>
+    <p>I am a Software Engineer at Netflix working on the Hawkins design system across web and TV.</p>
     <p>
       I like working where design meets engineering, turning complex ideas into clean, flexible UI systems that can
       evolve over time.
@@ -75,7 +72,7 @@
       &__img {
         padding: var(--space-medium);
 
-        filter: grayscale(1);
+        // filter: grayscale(1);
       }
     }
   }
