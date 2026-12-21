@@ -1,6 +1,7 @@
 <script lang="ts">
   import Dialog from '$lib/components/Dialog.svelte';
   import Image from '$lib/components/Image.svelte';
+  import Letterboxd from '$lib/components/Letterboxd.svelte';
   import Section from '$lib/components/Section.svelte';
   import TextBlock from '$lib/components/TextBlock.svelte';
   import type { LetterboxdFeedItem } from '$lib/types/letterboxd-feed';
@@ -30,12 +31,6 @@
     }
 
     open = true;
-  };
-
-  const formatMemberRating = (rating: number): string => {
-    const normalizedRating = Math.max(0, Math.min(5, Math.round(rating * 2) / 2));
-
-    return `${(normalizedRating / 5) * 100}%`;
   };
 </script>
 
@@ -104,26 +99,7 @@
     </TextBlock>
 
     {#if letterboxdFeed.length > 0}
-      <ul class="Header__movies">
-        {#each letterboxdFeed as { title, link, poster, memberRating } (link)}
-          <li>
-            <a href={link} target="_blank" rel="external noopener noreferrer" aria-label="{title} on Letterboxd">
-              <Image src={poster} alt={title} />
-            </a>
-            {#if memberRating !== undefined}
-              <span
-                class="Header__rating"
-                style:--header-rating={formatMemberRating(memberRating)}
-                role="img"
-                aria-label={`${memberRating} out of 5 stars`}
-              >
-                <span class="Header__rating--empty" aria-hidden="true">★★★★★</span>
-                <span class="Header__rating--full" aria-hidden="true">★★★★★</span>
-              </span>
-            {/if}
-          </li>
-        {/each}
-      </ul>
+      <Letterboxd {letterboxdFeed} />
     {/if}
   </Section>
 </Dialog>
@@ -149,29 +125,6 @@
       @extend %action-transition;
     }
 
-    &__rating {
-      position: relative;
-
-      display: inline-block;
-
-      white-space: nowrap;
-
-      &--empty {
-        -webkit-text-fill-color: transparent;
-        -webkit-text-stroke: 1px currentcolor;
-      }
-
-      &--full {
-        position: absolute;
-        top: 0;
-        left: 0;
-
-        width: var(--header-rating);
-
-        overflow: hidden;
-      }
-    }
-
     &__images {
       display: grid;
       grid-template-columns: 1fr;
@@ -183,18 +136,6 @@
 
       :global(.Image) {
         padding: var(--space-small);
-      }
-    }
-
-    &__movies {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: var(--space-extra-small);
-
-      text-align: center;
-
-      @include media.at('small') {
-        grid-template-columns: repeat(4, 1fr);
       }
     }
   }
