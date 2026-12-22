@@ -1,14 +1,13 @@
 //----------------------------------------------
-//  Full Width Border - full-width-border()
-//  @description: Creates a 100vw top border
+//  Full Width Border Before - full-width-border-before()
+//  @description: Positions a 100vw border from the top or bottom
 //----------------------------------------------
-@mixin full-width-border($after: false) {
-  position: relative;
-
+@mixin full-width-border-before($top: null, $bottom: null) {
   &:before {
     content: '';
     position: absolute;
-    top: 0;
+    top: $top;
+    bottom: $bottom;
     left: 50%;
 
     height: 1px;
@@ -17,6 +16,16 @@
     background-color: var(--color-black);
     transform: translateX(-50%);
   }
+}
+
+//----------------------------------------------
+//  Full Width Border - full-width-border()
+//  @description: Creates a 100vw top border
+//----------------------------------------------
+@mixin full-width-border($after: false) {
+  position: relative;
+
+  @include full-width-border-before($top: 0);
 
   @if $after {
     &:after {

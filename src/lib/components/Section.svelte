@@ -20,7 +20,7 @@
   @use '../../styles/tools/mixins-media' as media;
 
   .Section {
-    @include mixins.full-width-border($after: true);
+    // @include mixins.full-width-border($after: true);
 
     display: flex;
     flex-direction: column;
@@ -29,6 +29,10 @@
 
     @include media.at('medium') {
       gap: var(--space-medium);
+    }
+
+    & + :global(.Section) {
+      @include mixins.full-width-border();
     }
   }
 </style>

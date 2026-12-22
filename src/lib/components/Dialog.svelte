@@ -66,6 +66,7 @@
 
 <style lang="scss">
   @use '../../styles/tools/extends';
+  @use '../../styles/tools/mixins' as mixins;
   @use '../../styles/tools/mixins-media' as media;
 
   .Dialog {
@@ -95,12 +96,16 @@
     }
 
     &__header {
+      @include mixins.full-width-border-before($bottom: 0);
+
       position: sticky;
-      top: var(--space-small);
+      top: 0;
       z-index: 99;
 
-      width: fit-content;
-      margin: var(--space-small) var(--space-medium) var(--space-small) var(--space-auto);
+      padding: var(--space-small) var(--space-medium);
+
+      background-color: var(--color-gray);
+      text-align: right;
     }
 
     &__close {

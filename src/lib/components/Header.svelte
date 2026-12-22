@@ -106,14 +106,19 @@
 
 <style lang="scss">
   @use '../../styles/tools/extends';
+  @use '../../styles/tools/mixins' as mixins;
   @use '../../styles/tools/mixins-media' as media;
 
   .Header {
+    @include mixins.full-width-border-before($bottom: 0);
+
     position: sticky;
     top: 0;
     z-index: 99;
 
     padding: var(--space-small) var(--space-medium);
+
+    background-color: var(--color-gray);
 
     &__list {
       display: flex;
